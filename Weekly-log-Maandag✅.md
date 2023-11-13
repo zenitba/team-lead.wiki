@@ -15,5 +15,13 @@
 ### W8 MAANDAG 6 NOVEMBER 2023✅
 
 ### W9 MAANDAG 13 NOVEMBER 2023✅
-<details><summary>Toggle me!</summary>Peek a boo!</details>
+
+<details open>
+<summary>Shopping list</summary>
+
+* Vegetables
+* Fruits
+* Fish
+
+</details>
 

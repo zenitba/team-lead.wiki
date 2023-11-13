@@ -16,7 +16,7 @@
 
 ### W9 MAANDAG 13 NOVEMBER 2023✅
 
-<details open>
+<details>
 <summary>Shopping list</summary>
 
 * Vegetables
